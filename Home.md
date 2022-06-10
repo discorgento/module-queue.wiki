@@ -5,7 +5,7 @@ Here you can take a look at all of the features available :D
  - [Upgrading from 2.x](https://github.com/discorgento/module-queue/wiki/Upgrading-from-2.x)
  - [What's new on 3.x release](https://github.com/discorgento/module-queue/wiki/What's-new-on-3.x-release)
  - [Admin config settings](https://github.com/discorgento/module-queue/wiki/Admin-config-settings)
- - CLI commands
+ - [CLI commands](https://github.com/discorgento/module-queue/wiki/CLI-commands)
  - ACL permissions
  - Under the hood
  - Testing
