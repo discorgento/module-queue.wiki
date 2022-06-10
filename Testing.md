@@ -11,4 +11,4 @@ bin/magento di:qu:ex
 ```
 
 Result:
-![image](https://user-images.githubusercontent.com/4603111/173090453-f6c9003d-d7b3-474b-899a-87644377dfa4.png)
+![image](https://user-images.githubusercontent.com/4603111/173095718-4db026b5-55e5-4b4f-b1ab-a10d3ba46895.png)
