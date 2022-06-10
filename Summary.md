@@ -1,0 +1,11 @@
+# Welcome! 👋🏼  
+Here you can take a look at all of the features available :D
+
+## Summary
+ - Upgrading from 2.x
+ - What's new on 3.x release
+ - Admin config settings
+ - CLI commands
+ - ACL permissions
+ - Under the hood
+ - Testing
