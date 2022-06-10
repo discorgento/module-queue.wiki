@@ -6,6 +6,6 @@ Here you can take a look at all of the features available :D
  - [What's new on 3.x release](https://github.com/discorgento/module-queue/wiki/What's-new-on-3.x-release)
  - [Admin config settings](https://github.com/discorgento/module-queue/wiki/Admin-config-settings)
  - [CLI commands](https://github.com/discorgento/module-queue/wiki/CLI-commands)
- - ACL permissions
- - Under the hood
+ - [ACL permissions](https://github.com/discorgento/module-queue/wiki/ACL-permissions)
+ - How it works
  - Testing
