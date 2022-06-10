@@ -7,5 +7,5 @@ Here you can take a look at all of the features available :D
  - [Admin config settings](https://github.com/discorgento/module-queue/wiki/Admin-config-settings)
  - [CLI commands](https://github.com/discorgento/module-queue/wiki/CLI-commands)
  - [ACL permissions](https://github.com/discorgento/module-queue/wiki/ACL-permissions)
- - @todo: How it works
- - @todo: Testing
+ - [How it works](https://github.com/discorgento/module-queue/wiki/How-it-works)
+ - [Testing](https://github.com/discorgento/module-queue/wiki/Testing)
