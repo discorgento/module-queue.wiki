@@ -1,5 +1,5 @@
 **Welcome!** 👋🏼  
-Here you can take a look at all of the features available :D
+Here you can take a look at all of the features available ;)
 
 **Summary**
  - [Upgrading from 2.x](https://github.com/discorgento/module-queue/wiki/Upgrading-from-2.x)
