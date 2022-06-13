@@ -1,4 +1,4 @@
-Now (since v3.1) you can also optionally group your jobs (like giving them an identifier per module, so you know more easily what happing with jobs of service x whatever you want.
+Now (since v3.1) you can also optionally group your jobs (like giving them an identifier per module), so you know more easily what happing with jobs of service x whatever you want.
 
 To use this feature, instead of the default [`->append(...$params)`](https://github.com/discorgento/module-queue#usage-%EF%B8%8F) method, you can use the brand new `->appendToGroup("groupd_identifier", ...$params)` one, like this:
 
