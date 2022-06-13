@@ -2,7 +2,7 @@
 
 To achieve this behavior in a really simple way, we:
  - use the `discorgento_queue` table on the database to store the jobs:
-![image](https://user-images.githubusercontent.com/4603111/173459342-1f62614a-990c-47ef-aa12-44cfacdfe8ef.png)
+![image](https://user-images.githubusercontent.com/4603111/173459417-b2c294ae-6123-4a49-ab6a-316a78eeb704.png)
 
  - use Magento cron to simulate a queue, running every 5 minutes;
 
