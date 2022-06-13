@@ -1,5 +1,5 @@
  - [queue management](https://github.com/discorgento/module-queue/wiki/Managing-the-queue) admin grid;
- - "result" field on the grid above to see the output of jobs (including exception messages on failed ones);
+ - "result" field on the [grid above](https://github.com/discorgento/module-queue/wiki/Managing-the-queue) to see the output of jobs (including exception messages on failed ones);
  - auto-retry failed jobs (3 tries by default, configurable through the new [admin settings](https://github.com/discorgento/module-queue/wiki/Admin-config-settings));
  - auto cleanup of old jobs (30 days for failed ones/7 days for successful ones, also [configurable via admin](https://github.com/discorgento/module-queue/wiki/Admin-config-settings));
  - [manual retry](https://github.com/discorgento/module-queue/wiki/Managing-the-queue) through the grid whenever you want;
