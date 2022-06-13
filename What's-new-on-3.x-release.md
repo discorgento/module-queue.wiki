@@ -6,4 +6,4 @@ What's new on 3.x release
  - manual retry through the grid whenever you want;
  - manul cancel/cleanup through the grid whenever you want;
  - [jobs grouping](https://github.com/discorgento/module-queue/wiki/Grouping-jobs) to easily distinguish them;
- - 100% retrocompatible with older releases, so we don't break yours or our stores 😬
+ - 100% retrocompatible with older releases, so we don't break yours or our stores 👊🏼
