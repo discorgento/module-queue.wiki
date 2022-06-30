@@ -1,4 +1,4 @@
-**Welcome!** 👋🏼  
+**Welcome!** 👋  
 Here you can take a look at all of the features available ;)
 
 **Summary**
