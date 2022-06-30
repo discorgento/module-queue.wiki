@@ -1,1 +1,1 @@
-we want **YOU** for [our community](https://discord.io/Discorgento)!
+We want **YOU** for [our community](https://discord.io/Discorgento) 🫵
