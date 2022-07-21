@@ -1,0 +1,1 @@
+ - JOB: class containing the heavy/third-party integration code. The second snippet on our README [Usage section](https://github.com/discorgento/module-queue#usage-%EF%B8%8F) is an example of a job;
